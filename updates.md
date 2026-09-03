@@ -1,5 +1,4 @@
-# Updating an Install
-
+# Updating an install
 How an installed Hearth becomes a newer Hearth without being uninstalled
 first. Nothing here is built yet; this is the design and the decision that
 sits under it.

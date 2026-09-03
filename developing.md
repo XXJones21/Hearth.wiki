@@ -191,23 +191,30 @@ anything under `backend/`, run `pack_backend.sh` before your next
 
 ## Writing documentation
 
-The wiki follows a fixed set of conventions, listed in full in
-[`_index.md`](Home):
+Every page in `wiki/` follows the same five conventions. They live here, and
+this is the only place that states them.
 
-- Markdown only, relative links only.
-- Frontmatter carries `title`, `status`, `last_reviewed`, `related`, and
-  `sources`.
-- One H1 per article, matching the frontmatter `title`.
-- Sentence case headings.
-- No emojis.
-- Canonical articles never link to `wiki/raw/`. If an article is compiled
-  from staged sources, name them in `sources` instead.
+1. Markdown only. Relative links only. One H1 per article, matching the
+   frontmatter `title`.
+2. Sentence case headings.
+3. Frontmatter carries `title`, `status`, `last_reviewed`, `related`, `sources`.
+4. Canonical articles never link to raw or unprocessed material. Where an
+   article is compiled from staged sources, name them in `sources`.
+5. No em dashes. No emojis.
+
+`scripts/lint_wiki.py` enforces all five. Run it from the repository root
+before you hand anything back; it exits non-zero on any finding.
+
+```
+python scripts/lint_wiki.py
+```
+
+Add `--summary` for counts per rule without the per-line detail.
 
 ## Where to start reading
 
 Start at [`_index.md`](Home); it links every article by the question it
 answers. If you are building the install experience or the first-time setup
 flow, read [`first-run.md`](first-run) next. If you are touching the
-backend or the packaging pipeline, [`backend/component-catalog.md`](component-catalog)
-and [`backend/build-pipeline.md`](build-pipeline) cover what the
-backend is made of and how the two platform artifacts get built.
+backend or the packaging pipeline, [Build pipeline](build-pipeline) covers how the two platform
+artifacts get built.

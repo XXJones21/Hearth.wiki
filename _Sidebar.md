@@ -3,14 +3,24 @@
 **Getting started**
 
 - [Getting started](getting-started)
-
-**Installing**
-
 - [Installing Hearth](installing)
 - [Installing on macOS](install-macos)
 - [Updating an install](updates)
 
-**The apps**
+**Meeting your persona**
+
+- [First run](first-run)
+- [Personas](personas)
+- [The persona face](persona-face)
+- [Voice](voice)
+
+**Living with a house**
+
+- [The second brain](second-brain)
+- [The house feed](house-feed)
+- [Apps and extensions](apps-and-extensions)
+
+**Running it on your devices**
 
 - [Hearth on Windows](windows)
 - [Hearth on macOS](macos)
@@ -18,27 +28,18 @@
 - [Hearth on Android](android)
 - [Hearth on Apple Vision Pro](visionos)
 
-**Using Hearth**
-
-- [First run](first-run)
-- [Personas](personas)
-- [The persona face](persona-face)
-- [The second brain](second-brain)
-- [Voice](voice)
-- [Apps and extensions](apps-and-extensions)
-
-**Developing**
+**Building and changing Hearth**
 
 - [Developing on Hearth](developing)
+- [Building a Hearth release](releasing)
 - [The card forge](card-forge)
 
-**Under the hood**
+**Looking under the hood**
 
-- [Component catalog](component-catalog)
 - [Native runtime](native-runtime)
 - [Build pipeline](build-pipeline)
 - [Packaging options](packaging-options)
-- [Portability ledger](portability-ledger)
-- [Voice engine](voice-engine)
+- [The voice engine](voice-engine)
+- [The tool catalog](tool-catalog)
 
-[Site map](sitemap)
+[What is not here](whats-not-here)

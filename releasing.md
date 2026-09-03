@@ -184,4 +184,4 @@ Artifacts and a `SHA256SUMS.txt` go in `releases/<version>/` alongside a
 0.1.0 alpha, published 2026-08-22, shipped Windows, macOS and Android. Its
 macOS half was built from a dedicated handoff document written for the Mac
 seat. This article supersedes it, that task is complete, and the original is
-kept at `wiki/raw/legacy/macos-package-handoff.md`.
+kept as a staged source, named in this page's frontmatter.

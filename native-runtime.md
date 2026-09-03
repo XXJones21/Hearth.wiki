@@ -3,7 +3,7 @@ Hearth's backend runs as native processes on both platforms. No WSL, no
 container, no Linux layer of any kind on the user's machine. Decided
 2026-08-06 after four parallel investigations; the decision memo and the three
 research reports are named in the frontmatter sources. WSL remains what it
-always was: the developer testbed where the Valinor house runs.
+always was: a tool on the build machine, not something Hearth ships.
 
 ## Why, in three sentences
 

@@ -126,7 +126,7 @@ The code can only be shown on the house's own machine. The routes that manage
 pairing answer from there and nowhere else, even to a caller with a valid
 token, so a stolen and already-paired phone cannot pair its thief's phone or
 revoke yours. The phone's own pairing screen says where to find a code,
-because a field labelled "Pairing code" with nothing else on it leaves no way
+because a field labeled "Pairing code" with nothing else on it leaves no way
 to work that out.
 
 **The phone can always get back in.** Three situations end with the same
@@ -268,3 +268,10 @@ list. The plan and its locked decisions are staged with this page's sources.
 Still owed from that plan: the
 cover-screen design pass, and what the lid shows during the boot window
 when the house is not yet reachable.
+
+## See also
+
+- [Hearth on iOS](ios)
+- [Hearth on Windows](windows)
+- [Hearth on Apple Vision Pro](visionos)
+- [First run](first-run)

@@ -197,13 +197,18 @@ this is the only place that states them.
 1. Markdown only. Relative links only. One H1 per article, matching the
    frontmatter `title`.
 2. Sentence case headings.
-3. Frontmatter carries `title`, `status`, `last_reviewed`, `related`, `sources`.
+3. Frontmatter carries `title`, `status`, `type`, `last_reviewed`, `related`,
+   `sources`. `type` is one of the six in [Page types](page-types), and
+   `status` is one of the six values task files use.
 4. Canonical articles never link to raw or unprocessed material. Where an
    article is compiled from staged sources, name them in `sources`.
 5. No em dashes. No emojis.
 
 `scripts/lint_wiki.py` enforces all five. Run it from the repository root
-before you hand anything back; it exits non-zero on any finding.
+before you hand anything back; it exits non-zero on any error.
+
+The conventions are the mechanical floor. For voice, naming, and page shape,
+see the [Hearth style guide](style-guide) and [Page types](page-types).
 
 ```
 python scripts/lint_wiki.py
@@ -218,3 +223,10 @@ answers. If you are building the install experience or the first-time setup
 flow, read [`first-run.md`](first-run) next. If you are touching the
 backend or the packaging pipeline, [Build pipeline](build-pipeline) covers how the two platform
 artifacts get built.
+
+## See also
+
+- [Hearth wiki](Home)
+- [First run](first-run)
+- [Build pipeline](build-pipeline)
+- [Native runtime](native-runtime)

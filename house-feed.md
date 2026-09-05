@@ -86,3 +86,9 @@ let you open it on the desktop rather than pretend it can reach it.
 - [The second brain](second-brain): where the check-ins and the reviews are
   written, and what a persona is allowed to read of another's.
 - [Personas](personas): who is writing all of this.
+
+## See also
+
+- [The second brain](second-brain)
+- [Personas](personas)
+- [Hearth on Windows](windows)

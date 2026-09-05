@@ -148,7 +148,7 @@ stays fixed so the list can be referred to by number.
 9. **`update_project`**: append a decision or note under a project's
    `Key Decisions`. The daily review does this on a schedule; a conversation
    cannot do it on purpose.
-10. **`session_summary`**: summarise and file the current conversation on
+10. **`session_summary`**: summarize and file the current conversation on
     request, rather than waiting for the idle timer or a New session click.
 
 ### Time and attention
@@ -204,3 +204,9 @@ domains in the first place. A persona offered fifteen tools chooses better than
 one offered twenty-nine, so the right question for a new tool is not "is this
 useful" but "whose domain is it in, and is that persona already carrying too
 much".
+
+## See also
+
+- [Apps and extensions](apps-and-extensions)
+- [The card forge](card-forge)
+- [The second brain](second-brain)

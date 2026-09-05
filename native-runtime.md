@@ -132,3 +132,9 @@ supervisor deletes the speech half of Python. None of them block shipping.
    gap WSL genuinely covered better.
 5. Tray lifecycle and autostart-at-login, the native answer to always-on.
 6. macOS signing and notarization, deferred until after the M1 Air round.
+
+## See also
+
+- [Packaging options](packaging-options)
+- [Build pipeline](build-pipeline)
+- [First run](first-run)

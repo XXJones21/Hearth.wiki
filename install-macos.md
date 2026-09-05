@@ -96,7 +96,7 @@ Hearth/
 Nothing is installed outside it. No system directories, no login items, no
 background service that runs when Hearth is closed.
 
-While Hearth is open it runs five local programs: the gateway your client
+While Hearth is open it runs five local programs: the harness your client
 talks to, a supervisor, the language model, the voice engine, and the voice
 service in front of it. They listen only on `127.0.0.1` and only while Hearth
 is running. Nothing is sent anywhere.
@@ -145,3 +145,9 @@ again from the beginning. Nothing outside that folder needs cleaning up.
 Once the install is done, Sulivan interviews you and you build a persona of
 your own together. That flow is being finished on Windows as of 2026-08-07 and
 will be documented when it lands, in [`first-run.md`](first-run).
+
+## See also
+
+- [First run](first-run)
+- [Native runtime](native-runtime)
+- [Hearth wiki](Home)

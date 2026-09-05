@@ -75,3 +75,8 @@ engine loads its list of voices at startup, so when a new persona is created
 the desktop app restarts the voice engine with a fresh scan; their voice
 wakes during the handover, which is why the setup guide asks for a moment
 before the new persona speaks.
+
+## See also
+
+- [The voice engine](voice-engine)
+- [Personas](personas)

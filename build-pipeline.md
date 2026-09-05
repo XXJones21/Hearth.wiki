@@ -189,3 +189,8 @@ them is research.
    are the product's voices and this has not been answered.
 3. **Who signs the macOS build?** Notarization needs an Apple Developer account
    and a signing identity, and nothing gets past Gatekeeper without it.
+
+## See also
+
+- [Packaging options](packaging-options)
+- [Hearth wiki](Home)

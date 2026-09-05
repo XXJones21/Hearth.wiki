@@ -4,11 +4,11 @@
 
 - [Getting started](getting-started)
 - [Installing Hearth](installing)
-- [Installing on macOS](install-macos)
 - [Updating an install](updates)
 
 **Meeting your persona**
 
+- [Meeting your persona](meeting-your-persona)
 - [First run](first-run)
 - [Personas](personas)
 - [The persona face](persona-face)
@@ -33,6 +33,8 @@
 - [Developing on Hearth](developing)
 - [Building a Hearth release](releasing)
 - [The card forge](card-forge)
+- [Hearth style guide](style-guide)
+- [Page types](page-types)
 
 **Looking under the hood**
 

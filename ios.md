@@ -93,7 +93,7 @@ the phone and the house belong to the same person.
 
 A request from the house's own machine (127.0.0.1) never needs a token,
 since the desktop client already has full filesystem access to everything
-the gateway could hand it. A request from anywhere else must present one.
+the harness could hand it. A request from anywhere else must present one.
 The routes that manage pairing itself, such as viewing or revoking paired
 devices, only answer from the house's own machine, even with a valid token,
 so a stolen and already-paired phone cannot pair its own thief's device or
@@ -144,3 +144,11 @@ The app is aimed at a single house on your own network. There is no
 directory of houses, and no cloud account tying your phone to a house.
 Entering a house's address in Settings and, once pairing lands, entering a
 code shown on that house, are the only two things the app asks of you.
+
+## See also
+
+- [First run](first-run)
+- [Hearth on Android](android)
+- [Hearth on Windows](windows)
+- [Hearth on macOS](macos)
+- [Hearth on Apple Vision Pro](visionos)

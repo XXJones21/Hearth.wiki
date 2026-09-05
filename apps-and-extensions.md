@@ -136,3 +136,9 @@ surface when that lands.
 
 Until an extension format exists, adding a card or a tool means editing this
 repository.
+
+## See also
+
+- [The card forge](card-forge)
+- [First run](first-run)
+- [Personas](personas)

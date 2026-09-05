@@ -186,3 +186,9 @@ journal is a shelf you reach for rather than a list you scroll.
 None of that makes the headset a better place to read a transcript than the
 phone. It makes it a better place for the house to be somewhere, rather
 than something you open.
+
+## See also
+
+- [Hearth on iOS](ios)
+- [Hearth on macOS](macos)
+- [First run](first-run)
